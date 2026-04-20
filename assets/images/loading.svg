@@ -1,0 +1,33 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="150" cy="150" r="140" fill="#EEF2FF" />
+
+  <!-- Brain outline -->
+  <g transform="translate(75, 70)">
+    <!-- Left hemisphere -->
+    <path d="M75 30 C40 25, 10 45, 10 75 C10 95, 20 110, 35 118 C30 130, 32 145, 45 152 C42 162, 48 175, 60 178 C62 188, 70 195, 80 195 L80 30 Z"
+      fill="#A5B4FC" stroke="#6366F1" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Right hemisphere -->
+    <path d="M85 30 C120 25, 150 45, 150 75 C150 95, 140 110, 125 118 C130 130, 128 145, 115 152 C118 162, 112 175, 100 178 C98 188, 90 195, 80 195 L80 30 Z"
+      fill="#C7D2FE" stroke="#6366F1" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Center line -->
+    <line x1="80" y1="30" x2="80" y2="195" stroke="#6366F1" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <!-- Brain folds left -->
+    <path d="M35 80 Q50 70, 50 90 Q50 108, 35 100" fill="none" stroke="#6366F1" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M30 120 Q48 112, 48 130" fill="none" stroke="#6366F1" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Brain folds right -->
+    <path d="M125 80 Q110 70, 110 90 Q110 108, 125 100" fill="none" stroke="#6366F1" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M130 120 Q112 112, 112 130" fill="none" stroke="#6366F1" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Question mark -->
+  <text x="150" y="175" text-anchor="middle" font-size="54" font-family="Arial, sans-serif" font-weight="bold" fill="#4F46E5" opacity="0.85">?</text>
+
+  <!-- Dots loading indicator -->
+  <circle cx="114" cy="248" r="10" fill="#6366F1" opacity="1"/>
+  <circle cx="150" cy="248" r="10" fill="#6366F1" opacity="0.6"/>
+  <circle cx="186" cy="248" r="10" fill="#6366F1" opacity="0.3"/>
+
+  <!-- Label -->
+  <text x="150" y="285" text-anchor="middle" font-size="15" font-family="Arial, sans-serif" fill="#6366F1" font-weight="bold" letter-spacing="2">LOADING...</text>
+</svg>
